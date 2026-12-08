@@ -1,5 +1,5 @@
 import type { Request, Response, NextFunction } from 'express';
-import { generateAnswer, AiServiceError } from '.aiService.js';
+import { generateAnswer, AiServiceError } from './aiService.js';
 
 const MAX_QUESTION_LENGTH = 2000;
 
