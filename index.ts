@@ -23,7 +23,7 @@ app.set('views', path.join(process.cwd(), 'views')); // EJSファイルを保存
 
 // 「/」にアクセスされたときの処理
 app.get('/', (req: Request, res: Response): void => {
-  res.send('20261110 test up');
+  res.send('test');
 });
 
 // Neonへの接続をSELECT文で確認する
